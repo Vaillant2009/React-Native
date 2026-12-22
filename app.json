@@ -1,5 +1,8 @@
 {
   "expo": {
+    "plugins": [
+      "expo-router"
+    ],
     "name": "rn-homework",
     "slug": "rn-homework",
     "version": "1.0.0",

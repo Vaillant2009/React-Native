@@ -1,8 +1,12 @@
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
 const cityDetails = [
-  { icon: '📍', label: 'Де знаходиться', value: 'Додай область або регіон' },
-  { icon: '💚', label: 'Моє улюблене місце', value: 'Розкажи, куди любиш ходити' },
+  { icon: '📍', label: 'Де знаходиться', value: 'Захід України, Львівська область' },
+  { icon: '💚', label: 'Моє улюблене місце', value: 'Стрийський парк — для прогулянок і відпочинку' },
+  { icon: '🏛️', label: 'Історичний центр', value: 'Площа Ринок і старовинні вулички' },
+  { icon: '🎭', label: 'Архітектурна окраса', value: 'Львівський національний театр опери та балету' },
+  { icon: '☕', label: 'Міський настрій', value: 'Затишні кав’ярні та аромат свіжої кави' },
+  { icon: '🌳', label: 'Зелений куточок', value: 'Високий замок і краєвид на місто' },
 ];
 
 export default function CityScreen() {
@@ -29,13 +33,13 @@ export default function CityScreen() {
 
       <View style={styles.cityNameCard}>
         <Text style={styles.cardEyebrow}>Я ЖИВУ В</Text>
-        <Text style={styles.cityName}>Назва твого міста</Text>
-        <Text style={styles.cityHint}>Заміни цей текст на назву свого міста</Text>
+        <Text style={styles.cityName}>Львів</Text>
+        <Text style={styles.cityHint}>Моє місто у Львівській області</Text>
       </View>
 
       <Text style={styles.sectionTitle}>Що робить його особливим?</Text>
       <Text style={styles.sectionDescription}>
-        Місто — це не лише будинки й вулиці, а й люди, затишні куточки та моменти, до яких хочеться повертатися.
+        Львів поєднує історичну архітектуру, зелені парки та жвавий культурний ритм. Тут можна гуляти старим містом, відпочивати у Стрийському парку й щоразу відкривати знайомі вулиці по-новому.
       </Text>
 
       <View style={styles.detailsList}>

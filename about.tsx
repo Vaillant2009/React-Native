@@ -1,6 +1,13 @@
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
-const interests = ['🎨  Творчість', '🎧  Музика', '🌿  Прогулянки'];
+const interests = [
+  '💻  Програмування',
+  '🎸  Гра на гітарі',
+  '🚲  Велоспорт',
+  '📚  Фантастика',
+  '🧠  Нові технології',
+  '🎵  Музика',
+];
 
 export default function AboutScreen() {
   return (
@@ -12,9 +19,9 @@ export default function AboutScreen() {
           <Text style={styles.avatarIcon}>✿</Text>
         </View>
         <Text style={styles.greeting}>Привіт! Я —</Text>
-        <Text style={styles.name}>Твоє ім’я</Text>
+        <Text style={styles.name}>Олександр</Text>
         <View style={styles.classBadge}>
-          <Text style={styles.classBadgeText}>ТВІЙ КЛАС АБО КУРС</Text>
+          <Text style={styles.classBadgeText}>УЧЕНЬ 9-Б КЛАСУ</Text>
         </View>
         <View style={styles.profileDecoration} />
       </View>
@@ -22,7 +29,7 @@ export default function AboutScreen() {
       <View style={styles.introBlock}>
         <Text style={styles.sectionTitle}>Кілька слів про мене</Text>
         <Text style={styles.introText}>
-          Тут можна розповісти, чим ти захоплюєшся, що тебе надихає та про що мрієш. Додай кілька речень про себе!
+          Мене звати Олександр, я навчаюся у 9-Б класі та живу у Львові. У вільний час програмую, вчуся грати на гітарі й катаюся на велосипеді. Ще люблю читати фантастику — цікаві історії надихають вигадувати власні ідеї.
         </Text>
       </View>
 
@@ -34,11 +41,11 @@ export default function AboutScreen() {
           </View>
         ))}
       </View>
-      <Text style={styles.interestHint}>Це приклади — заміни їх на свої захоплення.</Text>
+      <Text style={styles.interestHint}>Заняття, які допомагають мені відпочити й дізнаватися нове.</Text>
 
       <View style={styles.quoteCard}>
         <Text style={styles.quoteMark}>“</Text>
-        <Text style={styles.quoteText}>Кожен день — нагода дізнатися про себе щось нове.</Text>
+        <Text style={styles.quoteText}>Великі ідеї починаються з цікавості та першого рядка коду.</Text>
         <Text style={styles.quoteAttribution}>МОЄ ПРАВИЛО</Text>
       </View>
 
